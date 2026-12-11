@@ -47,7 +47,7 @@ jobs:
           enable_kvm: true
           extra_nix_config: "system-features = nixos-test benchmark big-parallel kvm"
       - name: Setup cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: linyinfeng
           signingKey: "${{ secrets.CACHIX_SIGNING_KEY }}"
@@ -80,7 +80,7 @@ jobs:
         with:
           github_access_token: "${{ secrets.GITHUB_TOKEN }}"
       - name: Setup cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: linyinfeng
           signingKey: "${{ secrets.CACHIX_SIGNING_KEY }}"
